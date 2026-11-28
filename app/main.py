@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from app.api.routes import health
+from app.api.routes import health, datasets
 
 app = FastAPI(
     title="ML Platform",
@@ -17,3 +17,4 @@ def root():
 
 
 app.include_router(health.router)
+app.include_router(datasets.router)
