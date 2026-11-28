@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+
+# Environment variables
+.env
+
+# Tests
+.pytest_cache/
+
+# Model artifacts
+artifacts/
+
+# Logs
+*.log
