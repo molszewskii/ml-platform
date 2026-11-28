@@ -1,4 +1,5 @@
 from fastapi import FastAPI
+from app.api.routes import health
 
 app = FastAPI(
     title="ML Platform",
@@ -15,8 +16,4 @@ def root():
     }
 
 
-@app.get("/health")
-def health_check():
-    return {
-        "status": "healthy"
-    }
+app.include_router(health.router)
